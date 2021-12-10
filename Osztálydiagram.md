@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/Hegylakok/monopoly/main/doc/logo.png)
+![](https://raw.githubusercontent.com/Hegylakok/monopoly/main/doc/monopoly.drawio.png)
