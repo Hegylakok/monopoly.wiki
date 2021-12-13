@@ -1,5 +1,4 @@
 ![](https://raw.githubusercontent.com/Hegylakok/monopoly/main/doc/logosmall.png)
-# FELHASZNÁLÓI KÉZIKÖNYV
 ## A játék célja:
 Összegyűjteni 180 kreditet, és ezzel megszerezni a diplomát.
 ## A játék menete:
