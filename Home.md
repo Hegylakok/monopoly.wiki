@@ -31,3 +31,9 @@ A meglepetés kártyák Neptun-üzeneteket rejtenek, amik a játékosok előreme
 * A Neptun mezőre lépve a játékos meglepetés kártyát húz, amely alapján változik a kreditmennyisége, átlaga stb.
 * Egyes játéktáblán elhelyezkedő mezők (tantermek, épületrészek) megvásárolhatóak, így ha azokra egy másik játékos lép, akkor köteles fizetni a tulajdonos részére a megvásárolt mezőhöz tartozó kreditmennyiséget. 
 * Bizonyos mezőkre lépve a játékos köteles fizetni a mezőn található szolgáltatás(ok)ért. 
+
+## Megvalósítási terv
+* A csapat humán, hardveres és szoftveres erőforrásai a projekt megvalósításához rendelkezésre állnak.
+* A megvalósítás várható költsége alacsony, a szoftver kis erőforrásigényű (lásd: processzor- és memória-kihasználás).
+* A szoftver várhatóan nem igényel nagymértékű későbbi karbantartást, illetve folyamatos üzemeltetési költsége sincs.
+* Bár a megrendelő nem tért ki minden részletre a megbízás során, illetve több részlet kivitelezését a csapatra bízta, a projekt megvalósítása közben a megrendelővel folyamatos kapcsolattartás szükséges.
