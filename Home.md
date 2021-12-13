@@ -1,25 +1,30 @@
 ![](https://raw.githubusercontent.com/Hegylakok/monopoly/main/doc/logosmall.png)
 # A Feladat Megfogalmazása
 ## A Projektről
-* asztali Java alkalmazás
-* Monopoly játék mintájára
-* tematika: Eötvös Loránd Tudományegyetem Savaria Egyetemi Központ
-* minden korosztály számára elérhető
-* többjátékos
-* rövidített játékidő => nagyobb játékélmény
-* fizetőeszköz: kredit
-* követelmények
-   * felhasználóbarát felület
-   * élményközpontúság
-   * gördülékeny játékmenet
+El szeretnénk készíteni egy olyan Monopoly szerű társasjátékot, ami az ELTE Savaria Egyetemi Központhoz kapcsolódik.
+* Nincs életkori korlát
+* Fizetőeszköz -> kredit
+* Cél -> bizonyos kreditmennyiség elérése
+* Játékidő -> min. 10p
+* Vásárolható mező -> min. 10db
+* Felhasználóbarát felület
+* Játéktér legyen kétdimenziós
+* Mezők -> ELTE részei
+* Meglepetés Kártyák -> Neptun-üzenetek
+* Start -> bizonyos kreditmennyiséggel
+* Körök eleje -> kreditet kapnak
+* Bizonyos mezőkre lépve a játékos köteles fizetni
 
 ## Kinézet
-* kétdimenziós játéktér
-* négyzetes pályavezetés
-* ELTE részei
-   * termek, könyvtár, büfé stb.
-* meglepetéskártyák
-   * Neptun üzenetek
+Maga a játéktér legyen kétdimenziós, a mezők vonatkozzanak az Eötvös Loránd Tudományegyetem egyes részeire, vagy annak mindennapjaira.
+A meglepetés kártyák Neptun-üzeneteket rejtenek, amik a játékosok előremenetelét befolyásolják, pl.:
+* "Értesítés önköltséges formára történő átsorolásról  (random mennyiségű kreditet nyersz  vesztesz)"
+* "Ügyintéző általi lejelentkeztetés történt egy tantárgyról (random mennyiségű kreditet nyersz  vesztesz)"
+* "Kurzus órarendi adatai módosultak (véletlenszerű mennyiségű kreditet nyersz vagy éppen vesztesz)"
+* "Kérés státusz módosítása történt, ezért (véletlenszerű mennyiségű kreditet nyersz vagy éppen vesztesz)"
+* "Az 5vös 5km-es futóversenyen vettél részt, menj a Start mezőre, és vedd fel a megérdemelt krediteket!"
+* "A B-Clubban csapattál hajnalig, kimaradsz egy körből."
+* "Teams-ről ledobott a wifi, ezért elvesztettél 1 kreditet."
 
 ## Játékmenet
 * A játékosok egy bizonyos mennyiségű kredittel kezdenek, és minden kör elején adott mennyiséget kapnak.
