@@ -1,5 +1,4 @@
-![ELTE MONOPOLY - SAVARIA EDITION](https://github.com/Hegylakok/monopoly/raw/main/Mono/doc/logo.png "ELTE MONOPOLY - SAVARIA EDITION")
-
+![](https://raw.githubusercontent.com/Hegylakok/monopoly/main/doc/logosmall.png)
 ## A Projektről
 * asztali Java alkalmazás
 * Monopoly játék mintájára
