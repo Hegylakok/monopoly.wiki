@@ -1,5 +1,3 @@
-# Tervezés:
-
 ## Programszerkezet:
 A programot modell/nézet architektúrában valósítjuk meg. A modell tartalmazza a feladat végrehajtását szolgáló programegységeket, az állapotkezelést, valamint az adatkezelést. A nézet tartalmazza a grafikus felhasználói felület megvalósítását, a felület elemeit és az eseménykezelőket 
 A felhasználó a nézettel kommunikál, a modell és a nézet egymással. A nézet meghívja a modell publikus műveleteit. A modell úgy kommunikál a nézettel, hogy a nézet kiolvassa a modell egyes változóit. 
