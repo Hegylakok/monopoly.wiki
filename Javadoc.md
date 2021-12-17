@@ -1,0 +1,1 @@
+[Javadoc](http://www.palinka.nhely.hu/javadoc)
